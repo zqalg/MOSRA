@@ -1,0 +1,6 @@
+numpy>=1.24,<3
+pandas>=2.0,<3
+scipy>=1.10,<2
+matplotlib>=3.7,<4
+pymoo>=0.6.1,<0.7
+openpyxl>=3.1,<4
